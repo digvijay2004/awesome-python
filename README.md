@@ -1157,7 +1157,7 @@ Inspired by [awesome-php](https://github.com/ziadoz/awesome-php).
 *Traditional full stack web frameworks. Also see [RESTful API](https://github.com/vinta/awesome-python#restful-api).*
 
 * Synchronous
-    * [django](https://github.com/django/django) - The most popular web framework in Python.
+    * [django](https://github.com/django/django) - A high-level Python web framework that promotes rapid development, clean design, and secure web applications.
         * [awesome-django](https://github.com/shahraizali/awesome-django)
         * [awesome-django](https://github.com/wsvincent/awesome-django)
     * [flask](https://github.com/pallets/flask) - A microframework for Python.
